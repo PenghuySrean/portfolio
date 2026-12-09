@@ -163,13 +163,14 @@ collections:
           - { label: "International Space Challenge (Distinction Award, 2022)", name: isc_distinction, widget: file, required: false }
 
   - name: profile
-    label: "Profile photo"
+    label: "Profile and visibility"
     files:
       - name: profile
-        label: "Profile photo"
+        label: "Profile and visibility"
         file: content/profile.json
         format: json
         fields:
+          - { label: "Show areas of interest", name: show_interests, widget: boolean, default: false, required: false, hint: "Turn on to show the section on the portfolio home page." }
           - { label: "Photo (shown in About)", name: photo, widget: image, required: false, hint: "Tip: crop it first at /portfolio/admin/crop.html. It makes a small square copy that uploads fast." }
           - { label: "Photo: left/right position (0 = left, 50 = centre, 100 = right)", name: focus_x, widget: number, value_type: int, min: 0, max: 100, default: 50, required: false }
           - { label: "Photo: up/down position (0 = top, 50 = centre, 100 = bottom)", name: focus_y, widget: number, value_type: int, min: 0, max: 100, default: 50, required: false }
