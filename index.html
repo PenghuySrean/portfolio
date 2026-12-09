@@ -27,7 +27,7 @@
     <aside class="rail" aria-label="Page sections">
       <ul class="rail-ticks">
         <li><a href="#about" data-sec="about" aria-label="About"><span class="tick"></span><span class="tick-label">About</span></a></li>
-        <li><a href="#interests" data-sec="interests" aria-label="Areas of interest"><span class="tick"></span><span class="tick-label">Areas of interest</span></a></li>
+        <li id="interests-nav" hidden><a href="#interests" data-sec="interests" aria-label="Areas of interest"><span class="tick"></span><span class="tick-label">Areas of interest</span></a></li>
         <li><a href="#projects" data-sec="projects" aria-label="Projects"><span class="tick"></span><span class="tick-label">Projects</span></a></li>
         <li><a href="#skills" data-sec="skills" aria-label="Skills"><span class="tick"></span><span class="tick-label">Skills</span></a></li>
         <li><a href="#experience" data-sec="experience" aria-label="Experience"><span class="tick"></span><span class="tick-label">Experience</span></a></li>
@@ -48,8 +48,8 @@
         <div class="about-text">
           <h2>About</h2>
           <p>I'm a space engineer by training. I finished my MSc in Space Engineering at Technische Universität Berlin in August 2026.</p>
-          <p>My work covers modelling and simulation of orbit and attitude dynamics and control, trajectory and mission design and analysis, subsystem design such as ADCS, communication, command and data handling and power, and space debris study.</p>
-          <p>My path into space began at my university in Cambodia, when I was a mechanical engineering student and a team of PhD students from the University of Tokyo ran a four-day space engineering workshop there. I had never imagined a career in space was possible from where I stood. That is why I work to lower the barriers to space, so that others in Cambodia who dream like I did can reach it too.</p>
+          <p>My path into space began at my university in Cambodia, where I was a mechanical engineering student when PhD students from the University of Tokyo conducted a four-day space engineering workshop. From that point on, my interest in space continued to grow. I moved to Europe to pursue my master’s degree and explore different areas of the space sector. Through my studies and work, I have contributed to projects involving rockets, rovers, satellite systems, space debris, and trajectory simulation and optimization.</p>
+          <p>My main interests are astrodynamics and space systems design. More recently, I have also developed an interest in autonomy, particularly for guidance, navigation and control.</p>
         </div>
         <div class="about-side">
           <figure class="photo" aria-label="Photo of Penghuy Srean">
@@ -65,7 +65,7 @@
         </div>
       </section>
 
-      <section id="interests">
+      <section id="interests" hidden>
       <div class="interests-block">
         <h2>Areas of interest</h2>
       <div class="interest-row">
@@ -234,7 +234,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js"></script>
     <script src="md.js?v=202610152030"></script>
-    <script src="site-content.js?v=202610211730"></script>
+    <script src="site-content.js?v=2026120901"></script>
     <script src="script.js?v=202610152030"></script>
   </body>
 </html>

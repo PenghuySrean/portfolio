@@ -110,6 +110,12 @@
     }
 
     const profile = await getJSON("content/profile.json");
+    if (profile && isTrue(profile.show_interests)) {
+      const section = document.getElementById("interests");
+      const nav = document.getElementById("interests-nav");
+      if (section) section.hidden = false;
+      if (nav) nav.hidden = false;
+    }
     if (profile && profile.photo) {
       const holder = document.querySelector(".photo-placeholder");
       if (holder) {
