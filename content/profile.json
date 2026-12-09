@@ -2,5 +2,6 @@
   "photo": "/portfolio/uploads/profile-photo.webp",
   "focus_x": 50,
   "focus_y": 50,
-  "zoom": 100
+  "zoom": 100,
+  "show_interests": false
 }
